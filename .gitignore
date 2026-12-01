@@ -1,0 +1,24 @@
+# Fichiers temporaires et sauvegardes des éditeurs
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+.~lock.*#
+
+# Configuration locale des éditeurs
+.vscode/
+.idea/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Journaux et caches locaux
+*.log
+__pycache__/
+
+# Répertoires de travail locaux (facultatifs)
+/local/
+/exports/
